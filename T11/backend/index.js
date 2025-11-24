@@ -1,15 +1,19 @@
-import express from "express";
-import routes from "./routes.js";
+import dotenv from "dotenv";
+dotenv.config();
 
-// TODO: complete me (loading the necessary packages)
+import express from "express";
 import cors from "cors";
+import routes from "./routes.js";
 
 const app = express();
 
-// TODO: complete me (CORS)
+// Load frontend URL from environment variable, with default for development
+// Remove trailing slash if present to ensure exact origin match
+const FRONTEND_URL = (process.env.FRONTEND_URL || "http://localhost:5173").replace(/\/$/, "");
+
+// Configure CORS to only accept requests from the frontend
 app.use(cors({
-    origin: FRONTEND_URL,
-    credentials: true
+    origin: FRONTEND_URL
 }));
 
 app.use(express.json());
