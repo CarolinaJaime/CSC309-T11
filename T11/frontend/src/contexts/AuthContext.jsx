@@ -135,7 +135,7 @@ export const AuthProvider = ({ children }) => {
     const register = async (userData) => {
         // TODO: complete me
         try {
-            const response = await fetch(`${BACKEND_URL}/register`, {
+            const response = await fetch(`${BACKEND_URL}/success`, {
                 method: "POST",
                 headers: {
                     "Content-Type": "application/json"
