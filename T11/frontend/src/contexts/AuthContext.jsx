@@ -116,8 +116,8 @@ export const AuthProvider = ({ children }) => {
                 setUser(userData.user);
             }
 
-            // Redirect to profile
-            navigate("/profile");
+            // Redirect to login
+            navigate("/login");
 
         } catch (error) {
             console.error("Login error:", error);
