@@ -121,7 +121,7 @@ export const AuthProvider = ({ children }) => {
 
         } catch (error) {
             console.error("Login error:", error);
-            return "An error occurred during login";
+            return "Invalid credentials";
         }
     };
 
@@ -155,7 +155,7 @@ export const AuthProvider = ({ children }) => {
 
         } catch (error) {
             console.error("Registration error:", error);
-            return "An error occurred during registration";
+            return "User Name already exists";
         }
     };
 
