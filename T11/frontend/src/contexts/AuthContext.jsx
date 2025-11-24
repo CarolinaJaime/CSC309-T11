@@ -116,8 +116,8 @@ export const AuthProvider = ({ children }) => {
                 setUser(userData.user);
             }
 
-            // Redirect to login
-            navigate("/login");
+            // Redirect to profile
+            navigate("/profile");
 
         } catch (error) {
             console.error("Login error:", error);
@@ -135,7 +135,7 @@ export const AuthProvider = ({ children }) => {
     const register = async (userData) => {
         // TODO: complete me
         try {
-            const response = await fetch(`${BACKEND_URL}/success`, {
+            const response = await fetch(`${BACKEND_URL}/register`, {
                 method: "POST",
                 headers: {
                     "Content-Type": "application/json"
